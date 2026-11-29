@@ -42,6 +42,7 @@ $ gcloud auth login --update-adc
 
 ## References
 
+- [Local MCP Server Security on Deployment](https://hi120ki.github.io/docs/ai-security/local-mcp-security/) — Security rationale behind the containerized execution and SHA-256 image digest pinning used in this repository.
 - [Vertex AI Search](https://cloud.google.com/enterprise-search)
 - [Introduction to Vertex AI Search](https://cloud.google.com/generative-ai-app-builder/docs/enterprise-search-introduction)
 
